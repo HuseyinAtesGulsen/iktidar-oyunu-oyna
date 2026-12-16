@@ -1,6 +1,6 @@
 // Çevrimdışı çalışma: dosyalar önbelleğe alınır. Sayfanın kendisi önce ağdan
 // istenir (güncelleme gelsin diye), ağ yoksa önbellekten açılır.
-const SURUM = 'iktidar-ded0cd029d';
+const SURUM = 'iktidar-bf4e526fe8';
 const DOSYALAR = ['./', 'index.html', 'manifest.webmanifest', 'simge/simge-180.png', 'simge/simge-192.png', 'simge/simge-512.png', 'simge/simge-maskable-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(SURUM).then((c) => c.addAll(DOSYALAR)).then(() => self.skipWaiting()));
